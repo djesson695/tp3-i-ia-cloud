@@ -63,7 +63,7 @@ Réglages : `PORT=8000`, `WEBSITES_PORT=8000`, `MODEL_VERSION=1.0.0`, `LOG_LEVEL
 | Contrôle | Observation |
 |---|---|
 | Sortie de `appsettings list` | **En clair** (valeur identique au sel généré). La sortie de `appsettings set` est masquée. |
-| Portail Azure, Configuration | Non relevé avant la suppression des ressources |
+| Portail Azure, Configuration | Masquée par défaut, affichable avec le bouton « Afficher la valeur » (observé le 7 décembre sur le même réglage de l'application de S5) |
 | Lisible par un processus du conteneur | Oui par conception (variable d'environnement). Non testé, faute de shell. |
 
 **Question 3.2.** Azure Key Vault. Avec l'identité managée, le réglage ne contiendrait qu'une référence au secret du coffre : plus aucune valeur secrète dans la configuration.
