@@ -1,0 +1,18 @@
+date 2026-12-07T17:27:30Z
+Nom
+---------------------
+plan-dermascan-djabou
+dermascan-api-djabou
+dermascan-djabou-s3
+attributions avant :
+PrincipalId                           Role
+------------------------------------  -------
+b85f239b-f9c0-437e-a3ef-44c3a216644a  AcrPull
+0a88304f-47d4-4be9-b484-275abcd2b2c4  AcrPull
+app dermascan-api-djabou identite b85f239b-f9c0-437e-a3ef-44c3a216644a
+app dermascan-djabou-s3 identite 0a88304f-47d4-4be9-b484-275abcd2b2c4
+attributions apres :
+(fin)
+exists rg-dermascan-s3-djabou : false
+rg-dermascan-s1-djabou
+1.0.0 2.0.0 s3-backup 

@@ -63,7 +63,7 @@ Réglages : `PORT=8000`, `WEBSITES_PORT=8000`, `MODEL_VERSION=1.0.0`, `LOG_LEVEL
 | Contrôle | Observation |
 |---|---|
 | Sortie de `appsettings list` | **En clair** (valeur identique au sel généré). La sortie de `appsettings set` est masquée. |
-| Portail Azure, Configuration | **À VÉRIFIER** dans le portail : `____` |
+| Portail Azure, Configuration | Non relevé avant la suppression des ressources |
 | Lisible par un processus du conteneur | Oui par conception (variable d'environnement). Non testé, faute de shell. |
 
 **Question 3.2.** Azure Key Vault. Avec l'identité managée, le réglage ne contiendrait qu'une référence au secret du coffre : plus aucune valeur secrète dans la configuration.
@@ -90,6 +90,24 @@ Réglages : `PORT=8000`, `WEBSITES_PORT=8000`, `MODEL_VERSION=1.0.0`, `LOG_LEVEL
 
 ## Mesures 16 et 17, question 7.1 (nettoyage)
 
-**À FAIRE après les captures** : le groupe n'est pas encore détruit.
+7 décembre 2026, 17:27 UTC. Sortie brute : `releves/14_nettoyage.txt`.
+
+**Mesure 16 : inventaire avant destruction.**
+
+| Relevé | Valeur |
+|---|---|
+| Ressources du groupe | 3 |
+| Types | 1 plan App Service (`plan-dermascan-djabou`), 2 applications web (`dermascan-djabou-s3` et l'ancienne `dermascan-api-djabou`) |
+| Registre | dans le groupe du registre, `rg-dermascan-s1-djabou` |
+
+**Mesure 17 : contrôles de destruction.**
+
+| Contrôle | Observation |
+|---|---|
+| `rg-dermascan-s3-djabou` apparaît-il encore ? | Non, `az group exists` renvoie `false` |
+| Attribution de rôle sur le registre | Les 2 `AcrPull` supprimées avant le groupe, aucune restante |
+| Groupe du registre | Toujours là, tags `1.0.0`, `2.0.0`, `s3-backup` |
+| Crédit restant | 27 € sur 91 € |
+| Écart avec la séance précédente | Non calculable : pas de relevé en fin de S2 |
 
 **Question 7.1.** Le registre est dans `rg-dermascan-s1-djabou` et l'application dans `rg-dermascan-s3-djabou` : `az group delete` sur le groupe S3 ne touche pas le registre. Avec un seul groupe, il aurait fallu supprimer les ressources une par une. L'attribution `AcrPull`, portée par le registre, doit être supprimée à part.

@@ -47,5 +47,5 @@ Relevés du 7 décembre 2026. Sorties brutes : `releves/01_faisabilite.txt`.
 
 **Question 1.2.** Tarif public (API Azure Retail Prices, 7 décembre 2026) : B1 Linux en `francecentral` à 0,018 $ l'heure, soit environ **13,1 $ par mois** (0,43 $ par jour) et par plan, hors registre.
 
-- Crédit restant (Cost Management) : **À COMPLÉTER** `____ $`
-- Jours finançables : crédit restant / 0,43 = `____`
+- Crédit restant (Cost Management) : **27 € sur 91 €**, relevé le 7 décembre 2026 après les séances 3 et 4 (11,52 € de coûts en décembre)
+- Jours finançables : 27 / 0,43 = environ **62 jours** pour un seul plan (en négligeant l'écart entre euro et dollar)
