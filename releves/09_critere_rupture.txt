@@ -1,0 +1,2 @@
+Critere pose le 2026-12-07 12:17:25, avant tout palier : rupture si p95 > 3 x p95 du palier 1 OU taux d echec > 1 % (un seul suffit).
+Paliers prevus : 10, 50, 100, 200 utilisateurs, 3 min chacun.

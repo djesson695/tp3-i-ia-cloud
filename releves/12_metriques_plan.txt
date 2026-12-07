@@ -1,0 +1,28 @@
+Timestamp             Name               Average
+--------------------  -----------------  ---------
+2026-12-07T11:18:00Z  CPU Percentage     97.0
+2026-12-07T11:19:00Z  CPU Percentage     38.0
+2026-12-07T11:20:00Z  CPU Percentage     25.0
+2026-12-07T11:21:00Z  CPU Percentage     27.0
+2026-12-07T11:22:00Z  CPU Percentage     20.0
+2026-12-07T11:23:00Z  CPU Percentage     57.0
+2026-12-07T11:24:00Z  CPU Percentage     79.0
+2026-12-07T11:25:00Z  CPU Percentage     64.0
+2026-12-07T11:26:00Z  CPU Percentage     98.0
+2026-12-07T11:27:00Z  CPU Percentage     98.0
+2026-12-07T11:28:00Z  CPU Percentage     99.0
+2026-12-07T11:29:00Z  CPU Percentage     92.0
+2026-12-07T11:30:00Z  CPU Percentage
+2026-12-07T11:18:00Z  Memory Percentage  81.0
+2026-12-07T11:19:00Z  Memory Percentage  80.0
+2026-12-07T11:20:00Z  Memory Percentage  81.0
+2026-12-07T11:21:00Z  Memory Percentage  83.0
+2026-12-07T11:22:00Z  Memory Percentage  82.0
+2026-12-07T11:23:00Z  Memory Percentage  83.0
+2026-12-07T11:24:00Z  Memory Percentage  80.0
+2026-12-07T11:25:00Z  Memory Percentage  81.0
+2026-12-07T11:26:00Z  Memory Percentage  83.0
+2026-12-07T11:27:00Z  Memory Percentage  83.0
+2026-12-07T11:28:00Z  Memory Percentage  83.0
+2026-12-07T11:29:00Z  Memory Percentage  83.0
+2026-12-07T11:30:00Z  Memory Percentage

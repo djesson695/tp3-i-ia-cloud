@@ -1,0 +1,15 @@
+Timestamp             Name                Total
+--------------------  ------------------  -------
+2026-12-07T11:18:00Z  Http Server Errors  0.0
+2026-12-07T11:19:00Z  Http Server Errors  0.0
+2026-12-07T11:20:00Z  Http Server Errors  0.0
+2026-12-07T11:21:00Z  Http Server Errors  0.0
+2026-12-07T11:22:00Z  Http Server Errors  0.0
+2026-12-07T11:23:00Z  Http Server Errors  0.0
+2026-12-07T11:24:00Z  Http Server Errors  0.0
+2026-12-07T11:25:00Z  Http Server Errors  0.0
+2026-12-07T11:26:00Z  Http Server Errors  0.0
+2026-12-07T11:27:00Z  Http Server Errors  0.0
+2026-12-07T11:28:00Z  Http Server Errors  0.0
+2026-12-07T11:29:00Z  Http Server Errors  0.0
+2026-12-07T11:30:00Z  Http Server Errors  0.0

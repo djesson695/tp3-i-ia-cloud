@@ -1,0 +1,46 @@
+2026-12-07 11:45:07
+--- regions
+Allowed resource deployment regions	5
+--- providers
+Microsoft.Web Registered
+Microsoft.ContainerInstance NotRegistered
+Microsoft.ContainerRegistry Registered
+--- plan
+{
+  "etat": null,
+  "nom": "plan-dermascan-djabou",
+  "region": "France Central",
+  "sku": "B1"
+}
+--- image
+{
+  "admin": false,
+  "login": "acrdermascandjabou.azurecr.io",
+  "sku": "Standard"
+}
+WARNING: Command group 'acr manifest' is in preview and under development. Reference and support levels: https://aka.ms/CLI_refstatus
+[
+  {
+    "arch": "amd64",
+    "date": "2026-10-26T18:23:17.8997353Z",
+    "digest": "sha256:0ed6698f1139d75c137f541f707a8be2b426093551ee83349ca7340242894a0f",
+    "os": "linux",
+    "tags": [
+      "s3-backup"
+    ]
+  },
+  {
+    "arch": "amd64",
+    "date": "2026-11-19T08:15:14.8430401Z",
+    "digest": "sha256:8279320bce2eb0feaf375b99658b1bf691ff5d6aaac347c2e36cd6fbe07155f6",
+    "os": "linux",
+    "tags": [
+      "1.0.0"
+    ]
+  }
+]
+--- roles sur ACR
+Role     P
+-------  ------------------------------------
+AcrPull  b85f239b-f9c0-437e-a3ef-44c3a216644a
+--- nom libre

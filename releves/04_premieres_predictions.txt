@@ -1,0 +1,13 @@
+2026-12-07 11:49:29
+{"model_loaded":true,"status":"ok"}
+
+{"entraine_le": "2026-11-19T07:50:31+00:00", "metriques": {"pr_auc": 0.02983880805444302, "pr_auc_hasard": 0.0012992983788754073, "precision_test": 0.005906406179009541, "rappel_test": 0.8, "roc_auc": 0.8916097002953014}, "prevalence_entrainement": 0.0008737396388764306, "rappel_cible": 0.8, "seuil": 0.46185670458394634, "version": "1.0.0"}
+colonnes 39
+colonnes charge.json: 39
+predict 1: 0.427665s code=200
+predict 2: 0.185275s code=200
+predict 3: 0.191894s code=200
+predict 4: 0.178678s code=200
+predict 5: 0.155779s code=200
+{"decision":"pas_de_signalement","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.46185670458394634,"version_modele":"1.0.0"}
+

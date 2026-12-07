@@ -1,0 +1,17 @@
+--- mesure 7 : valeur affichee par le CLI en clair ?
+oui, en clair (valeur identique au sel genere)
+sonde=/health
+nb_reglages=9
+11:49:54 restart
+11:49:56 200 +1s
+11:50:06 200 +11s
+--- seuil S2
+11:57:24 health 200 +15s
+--- seuil S2
+{"decision":"pas_de_signalement","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.461857,"version_modele":"1.0.0"}
+
+11:57:29 set SEUIL=0.0461857
+vu apres 66s : {"decision":"examen_recommande","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.0461857,"version_modele":"1.0.0"}
+11:58:39 set SEUIL=0.461857
+vu apres 68s : {"decision":"pas_de_signalement","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.461857,"version_modele":"1.0.0"}
+version model/info: 1.0.0

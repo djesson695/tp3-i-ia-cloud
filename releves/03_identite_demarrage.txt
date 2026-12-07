@@ -1,0 +1,10 @@
+principalId=0a88304f-47d4-4be9-b484-275abcd2b2c4
+portee=/subscriptions/cb51f5e1-d461-4358-a172-624b54094faf/resourceGroups/rg-dermascan-s1-djabou/providers/Microsoft.ContainerRegistry/registries/acrdermascandjabou
+11:47:03 attribution AcrPull
+None
+11:47:11 restart
+11:47:43 000 +30s
+11:47:54 503 +41s
+11:48:34 000 +81s
+11:49:14 000 +121s
+11:49:25 200 +132s

@@ -1,0 +1,6 @@
+12:03:07 envoi
+{"model_loaded":true,"status":"ok"}
+ [200]
+model/info [200]
+{"error":"colonnes manquantes","manquantes":["sex","anatom_site_general","clin_size_long_diam_mm","tbp_tile_type","tbp_lv_A","tbp_lv_Aext","tbp_lv_B","tbp_lv_Bext","tbp_lv_C","tbp_lv_Cext"],"nb_manquantes":38}
+ [400]

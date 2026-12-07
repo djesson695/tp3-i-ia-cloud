@@ -1,0 +1,12 @@
+11:45:29 arret ancienne app
+11:45:30 creation
+WARNING: App settings have been redacted. Use `az webapp/logicapp/functionapp config appsettings list` to view.
+{
+  "etat": "Running",
+  "hote": "dermascan-djabou-s3.azurewebsites.net"
+}
+WARNING: App settings have been redacted. Use `az webapp/logicapp/functionapp config appsettings list` to view.
+--- mesure 4 (avant role)
+11:46:38
+code=503 duree=11.559469s
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>503 Service Unavailable</title><style>*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:#fff;color:#1f2937;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px}.wrap{width:min(680px,100%);d
