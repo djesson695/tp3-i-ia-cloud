@@ -1,6 +1,6 @@
 # Rapport de charge (séance 3, partie 5)
 
-Test du 7 décembre 2026, de 11:18 à 11:30 UTC, sur `https://dermascan-djabou-s3.azurewebsites.net` (plan B1, une instance, Gunicorn avec un seul worker synchrone par défaut). Locust 2.48.0 lancé depuis mon poste. Sorties brutes : `palier[1-4]_*.csv` et `palier[1-4].html`.
+Test du 7 décembre 2026, de 11:18 à 11:30 UTC, sur `https://dermascan-djabou-s3.azurewebsites.net` (plan B1, une instance, Gunicorn avec un seul worker synchrone par défaut). Locust 2.48.0 lancé depuis mon poste. Sorties brutes : `charge/csv/palier[1-4]_*.csv` et `charge/rapports/palier[1-4].html`.
 
 ## Scénario (question 5.1)
 

@@ -1,6 +1,6 @@
 # Journal d'incident (séance 3, partie 4)
 
-7 décembre 2026. Heures en UTC. Sorties brutes : `releves/06` à `releves/08`, archive `logs_s3.zip`.
+7 décembre 2026. Heures en UTC. Sorties brutes : `releves/06` à `releves/08`, archive `releves/logs_s3.zip`.
 
 ## Mesure 9 : ce que les logs laissent voir
 
